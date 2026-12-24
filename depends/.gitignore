@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+SDKs/
+work/
+built/
+sources/
+config.site
+x86_64*
+i686*
+mips*
+arm*
+aarch64*
